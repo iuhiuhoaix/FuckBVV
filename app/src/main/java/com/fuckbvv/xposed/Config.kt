@@ -3,7 +3,7 @@ package com.fuckbvv.xposed
 import de.robv.android.xposed.XSharedPreferences
 
 object Config {
-    const val MODULE_PACKAGE = "com.fuckbvv.xposed"
+    const val MODULE_PACKAGE = "io.github.iuhiuhoaix.fuckbvv"
     const val TARGET_PACKAGE = "tv.danmaku.bili"
     const val PREFS_NAME = "fuckbvv_prefs"
 
