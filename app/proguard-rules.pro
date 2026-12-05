@@ -1,0 +1,1 @@
+-keep class com.fuckbvv.xposed.MainHook { *; }

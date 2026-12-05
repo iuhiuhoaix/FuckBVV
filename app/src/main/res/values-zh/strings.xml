@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">去你妈的竖屏视频</string>
+    <string name="xposed_description">屏蔽首页、播放页与后续推荐的竖屏视频模式，保持首页与列表布局正常</string>
+</resources>
